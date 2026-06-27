@@ -1,0 +1,38 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# Database
+asyncpg
+sqlalchemy
+alembic
+
+# Redis
+redis
+aioredis
+
+# HTTP client
+httpx
+aiohttp
+
+# GeoIP
+geoip2
+maxminddb
+
+# WebSocket
+python-socketio
+websockets
+
+# Utilities
+python-multipart
+python-jose[cryptography]
+passlib
+bcrypt
+pyotp
+
+# Logging
+loguru
+
+# Date/Time
+python-dateutil
